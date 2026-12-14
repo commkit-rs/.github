@@ -6,6 +6,8 @@
 
 A modular ecosystem of Rust crates providing common abstractions and implementations for communication interfaces, transport protocols, and diagnostic services. Designed with portability, extensibility, and `no_std` compatibility in mind, commkit provides a consistent foundation for building communication stacks across embedded and desktop platforms.
 
+You can try out commkit with the [commtool](https://github.com/commkit-rs/commtool) utility for desktop (Windows/macOS/Linux)
+
 ## Link
 
 Implementations of core types for the data link/network layer. These include structures, packet implementations, and common code.
