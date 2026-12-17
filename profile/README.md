@@ -27,8 +27,9 @@ Common transport protocol code, which translates between raw network packets and
 Common diagnostic protocols which assign structured meaning to messages sent and received for the application layer.
 
 - [commkit-diag](https://github.com/commkit-rs/commkit-diag) — Shared diagnostic types
-- [commkit-diag-iso-14229-1](https://github.com/commkit-rs/commkit-diag-iso-14229-1) — UDS client and server
-- [commkit-diag-iso-14230-3](https://github.com/commkit-rs/commkit-diag-iso-14230-3) — KWP2000 client and server
+- [commkit-diag-sae-j1979](https://github.com/commkit-rs/commkit-diag-sae-j1979) - OBD-II
+- [commkit-diag-iso-14229-1](https://github.com/commkit-rs/commkit-diag-iso-14229-1) — UDS
+- [commkit-diag-iso-14230-3](https://github.com/commkit-rs/commkit-diag-iso-14230-3) — KWP2000
 
 ## HAL
 
